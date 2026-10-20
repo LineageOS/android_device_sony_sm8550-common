@@ -51,6 +51,24 @@
       "parentUuid": "106c0828_26742065",
       "revId": "b83a9947a8cfa2d4fd1154df4bb74e6b9a04958d",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5f50346f_11ef56b6",
+        "filename": "overlay/SonyYodoSystemUIResCommon/res/values/dimens.xml",
+        "patchSetId": 1
+      },
+      "lineNbr": 11,
+      "author": {
+        "id": 14962
+      },
+      "writtenOn": "2026-10-20T13:52:44Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "106c0828_26742065",
+      "revId": "b83a9947a8cfa2d4fd1154df4bb74e6b9a04958d",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
