@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "ac8d9fab_981398eb",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 31578
+      },
+      "writtenOn": "2026-12-03T16:29:11Z",
+      "side": 1,
+      "message": "If it does not look good on pdx235, I can move it to pdx234 repo",
+      "revId": "edb46ea5cc113a51cdcac027442ec8baf21040e1",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
